@@ -10,6 +10,22 @@
 
 『メイドインアビス』を題材にした非公式のファン作品です。既存のボクセル映像の構図と進行を参考に、地形、建物、質感をコードで組み立てて描画しました。
 
+## Minecraftで歩く「大穴の探窟記」
+
+**[ワールド本体をダウンロード（Java版 1.21.4・案内図付き ZIP）](https://github.com/oryuuuuuuAI/cavern-flight/archive/refs/heads/world-1.21.4.zip)**
+
+映像の地形をもとに、オースから深界六層の最後の橋までを10駅に分けました。灯りを追って歩くか、探窟手帳の駅名をクリックして好きな場所へ移動できます。各駅の脇道には探窟印がひとつずつあります。
+
+1. ZIPを展開し、中の `Cavern-Expedition` フォルダを Minecraft の `saves` に入れます。目印はフォルダ直下の `level.dat` です。
+2. Java版 1.21.4 の「シングルプレイ」で「大穴の探窟記」を開きます。遊ぶための追加Modは不要です。
+3. 探窟手帳を右クリックして2〜3ページを開くと、行き先を選べます。迷ったときはチャットで `/trigger rescue` を実行します。
+
+ZIP内の `Cavern-Expedition-Guide.html` をブラウザで開くと、10駅の眺望図、道順、座標をオフラインで確認できます。
+
+[導入方法と操作ガイド](https://github.com/oryuuuuuuAI/cavern-flight/tree/world-1.21.4#readme)　／　[WorldEdit用の建築データをダウンロード（75点・ZIP）](https://github.com/oryuuuuuuAI/cavern-flight/archive/refs/heads/worldedit-1.21.4.zip)　／　[建築データの使い方](https://github.com/oryuuuuuuAI/cavern-flight/tree/worldedit-1.21.4#readme)
+
+ワールドと建築データは配布用ブランチに収録しています。`main` の「Code → Download ZIP」では映像のソース一式を取得できます。
+
 ## 本編をブラウザで見る
 
 Node.js 22.13 以降、npm、WebGL 2 が使えるブラウザを用意します。
