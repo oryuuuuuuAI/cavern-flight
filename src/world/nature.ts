@@ -122,3 +122,4 @@ export function mound(b:Batch,x:number,d:number,z:number,rx:number,rz:number,hei
   },d+height*1.76)
 }
 export function ringGap(a:number,centre:number){return abs((a-centre+PI+2*tau)%tau-PI)}
+

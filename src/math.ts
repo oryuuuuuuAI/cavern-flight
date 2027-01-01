@@ -52,3 +52,4 @@ export function noise(x:number,z:number) {
 export function fbm(x:number,z:number){
   return .55*noise(x,z)+.28*noise(x*2.13-19,z*2.13+103)+.12*noise(x*4.43,z*4.43)+.05*noise(x*9.7,z*9.7)
 }
+

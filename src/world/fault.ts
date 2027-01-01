@@ -165,3 +165,4 @@ export function fault(add:Add){
   add('Inverted forest / suspension bridge',23,44,outpost)
   add('Great Fault / fluted shaft',22,55.5,wall)
 }
+

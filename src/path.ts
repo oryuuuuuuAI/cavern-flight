@@ -144,3 +144,4 @@ export function nearFlight(x:number,d:number,z:number,rx:number,ry=rx,rz=rx){
   }
   return false
 }
+

@@ -522,3 +522,4 @@ export function capital(add:Add){
   add('Capital / basalt',111,135,b=>canyon(b,3561,3799,194,197,814))
   add('Capital / final crossing',114,138,abyss)
 }
+

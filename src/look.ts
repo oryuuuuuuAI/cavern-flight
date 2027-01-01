@@ -75,3 +75,4 @@ export function look(t:number) {
   const fog=new Vector3(...[16,8,0].map(j=>lerp((a[1]>>j)&255,(b[1]>>j)&255,u)/255))
   return {fog,far:val(2),exposure:val(3),shafts:val(4),bloom:val(5),contrast:val(6)}
 }
+

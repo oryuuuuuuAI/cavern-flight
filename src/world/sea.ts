@@ -416,3 +416,4 @@ export function sea(add:Add){
     g.rotation.set(-.126+.262*smooth(98,100,t)-.101*smooth(100.18,101.79,t)+.28*smooth(102.46,104,t),yaw,.046*sin(t*1.26),'YXZ')
   })
 }
+

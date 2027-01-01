@@ -1,38 +1,15 @@
-<!doctype html>
-<html lang="ja">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101414">
-  <link rel="icon" href="data:,">
-  <title>大穴を降りる ｜ ABYSS</title>
-  <link rel="stylesheet" href="/src/style.css">
-</head>
-<body>
-  <main>
-    <header>
-      <div class="identity"><svg width="34" height="34" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.45" aria-hidden="true">
-        <path d="M2 11 18 3l16 8-16 8L2 11Zm0 6 16 8 16-8M6 25l12 6 12-6"/>
-        <path d="m11 11 7-3.5 7 3.5-7 3.5Z" fill="currentColor"/></svg>
-        <h1>大穴を降りる</h1><span>ABYSS</span>
-      </div>
-      <label>表示画質<select id="quality"><option value="640">軽量</option><option value="960">標準</option><option value="1280">HD</option></select></label>
-    </header>
-    <section id="player">
-      <canvas aria-label="大穴の上空から深界六層までの降下映像"></canvas>
-      <div id="loading" role="status">地形を生成中…</div>
-    </section>
-    <footer>
-      <nav aria-label="見どころ"></nav>
-      <div class="row">
-        <button id="play" type="button" aria-label="再生"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor"><path id="symbol" d="M5 2.5 17 10 5 17.5Z"/></svg></button>
-        <output>0:00.0</output>
-        <input aria-label="再生位置" type="range" min="0" max="139" step="any" value="0">
-        <span>2:19.0</span>
-        <button id="expand" aria-label="全画面表示"><svg width="21" height="21" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.7" fill="none"><path d="M8 3H3v5m9-5h5v5M3 12v5h5m4 0h5v-5"/></svg></button>
-      </div>
-    </footer>
-  </main>
-  <script type="module" src="/src/main.ts"></script>
-</body>
-</html>
+<!doctype html><html lang="ja"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><meta name="theme-color" content="#172621"><title>大穴の探窟記 | Browser Edition</title></head><body>
+<canvas id="view" aria-label="大穴の3D探索画面"></canvas>
+<div class="vignette"></div>
+<header><div class="brand"><span class="crest">◇</span><div><b>大穴の探窟記</b><small>BROWSER EXPEDITION</small></div></div><div class="station"><span id="station-number">01 / 10</span><strong id="station-name">オース</strong><small id="depth">地上</small></div><button id="journal" aria-label="探窟手帳">▣ <span>手帳</span><b id="count">0/10</b></button></header>
+<aside id="goal"><span class="tag">現在の目標</span><b id="objective">探窟印を見つけよう</b><small id="direction">金の光を目印に進む</small><div class="track"><i id="progress"></i></div></aside>
+<div id="reticle" aria-hidden="true">·</div><div id="marker" aria-hidden="true"><span>◇</span><b>探窟印</b><small></small></div>
+<div id="toast" role="status"></div>
+<div id="controls"><button id="reset" title="出発地点へ戻る">↺ 復帰</button><button id="flight" title="自由飛行モード切替">◇ 歩行</button><button id="quality" title="描画解像度切替">画質: 標準</button></div>
+<div id="touch"><div id="stick" aria-label="移動ジョイスティック"><i></i><span>移動</span></div><div class="touch-actions"><button id="jump" aria-label="ジャンプ">↑</button><button id="descend" aria-label="下降">↓</button><button id="sprint" aria-label="ダッシュ">走</button></div></div>
+<div id="help"><small>WASD / 矢印：移動　・　マウス：視点　・　Space：ジャンプ　・　Shift：走る　・　Esc：解除</small><button id="lock">視点を固定</button></div>
+<div id="panel" hidden><div class="panel-head"><div><span class="tag">EXPEDITION LOG</span><h2>探窟手帳</h2><p id="journal-info">10地点の探窟印を集めて、最深部を目指そう。</p></div><button id="close" aria-label="閉じる">×</button></div><nav id="stations" aria-label="移動地点"></nav><p class="note">金色の印に近づくと自動で記録。各地点へ自由に移動できます。足場を外れて落ちたら復帰します。</p></div>
+<div id="intro"><div class="intro-box"><span class="tag">THE DESCENT • 10 STATIONS</span><h1>大穴の探窟記</h1><p>あの映像の世界へ、<br>今度はあなた自身の足で。</p><div class="intro-detail">オースから深界六層へ。元映像のボクセル地形を使った、独立したブラウザ版探窟ゲーム。</div><button id="start" disabled>地形を準備中…</button><small>PC・スマートフォン対応 ／ セーブはこのブラウザ内</small></div></div>
+<div id="loading" hidden><div class="loader"></div><b id="loading-text">地形を準備しています</b><small>少しお待ちください</small></div>
+<div id="error" hidden role="alert"></div>
+<script type="module" src="/src/explorer.ts"></script></body></html>
