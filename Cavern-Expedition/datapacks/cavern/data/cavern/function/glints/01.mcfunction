@@ -1,0 +1,11 @@
+execute positioned 214.5 166.15 430.5 if entity @s[distance=..22] run particle minecraft:end_rod ~ ~ ~ 0.7 0.22 0.7 0.02 3 normal @s
+execute positioned 280.5 164.15 477.5 if entity @s[distance=..22] run particle minecraft:end_rod ~ ~ ~ 0.7 0.22 0.7 0.02 3 normal @s
+execute positioned 274.5 164.15 477.5 if entity @s[distance=..22] run particle minecraft:end_rod ~ ~ ~ 0.7 0.22 0.7 0.02 3 normal @s
+execute positioned 268.5 164.15 477.5 if entity @s[distance=..22] run particle minecraft:end_rod ~ ~ ~ 0.7 0.22 0.7 0.02 3 normal @s
+execute positioned 262.5 164.15 477.5 if entity @s[distance=..22] run particle minecraft:end_rod ~ ~ ~ 0.7 0.22 0.7 0.02 3 normal @s
+execute positioned 256.5 164.15 477.5 if entity @s[distance=..22] run particle minecraft:end_rod ~ ~ ~ 0.7 0.22 0.7 0.02 3 normal @s
+execute positioned 250.5 164.15 477.5 if entity @s[distance=..22] run particle minecraft:end_rod ~ ~ ~ 0.7 0.22 0.7 0.02 3 normal @s
+execute positioned 244.5 164.15 477.5 if entity @s[distance=..22] run particle minecraft:end_rod ~ ~ ~ 0.7 0.22 0.7 0.02 3 normal @s
+execute positioned 238.5 164.15 477.5 if entity @s[distance=..22] run particle minecraft:end_rod ~ ~ ~ 0.7 0.22 0.7 0.02 3 normal @s
+execute positioned 232.5 164.15 477.5 if entity @s[distance=..22] run particle minecraft:end_rod ~ ~ ~ 0.7 0.22 0.7 0.02 3 normal @s
+execute positioned 224.5 183.15 346.5 if entity @s[distance=..22] run particle minecraft:wax_on ~ ~ ~ 0.7 0.22 0.7 0.02 3 normal @s
