@@ -1,53 +1,21 @@
-# 大穴を降りる
+# 大穴の探窟記　WorldEdit用の建築データ
 
-[![大穴と、その縁に広がるオースの街](docs/cover.jpg)](docs/preview.webm)
+**[WorldEdit用のZIPをダウンロード](https://github.com/oryuuuuuuAI/cavern-flight/archive/refs/heads/worldedit-1.21.4.zip)**　｜　[探索ワールド本体](https://github.com/oryuuuuuuAI/cavern-flight/tree/world-1.21.4)　｜　[映像とソース](https://github.com/oryuuuuuuAI/cavern-flight)
 
-オースの赤い屋根をかすめ、雲と滝を抜けて深界六層へ。市場の灯りから、白い花畑、渦の中の潜水艇、遺跡にかかる橋までを、ひと続きの降下でたどります。
+Minecraft Java Edition 1.21.4 用の Sponge Schematic v2 形式です。対象バージョンと使用中のModローダーに対応する WorldEdit を用意し、バックアップを取ったテスト用ワールドでお試しください。手帳や転移床の機能は探索ワールド本体に含まれます。
 
-[約44秒の抜粋を見る（WebM・4.49 MB）](docs/preview.webm)
+| フォルダ | 点数 | 内容 |
+| --- | ---: | --- |
+| `WorldEdit/Landmarks` | 10 | 市場、滝、時計など見どころの抜粋 |
+| `WorldEdit/Tiles` | 55 | 1駅を複数のファイルに分割したもの |
+| `WorldEdit/Layers` | 10 | 各駅の全体版 |
 
-本編は 2 分 19 秒のワンカットです。この抜粋では 17 の場面を等速でつないでいます。音声はありません。後半にカメラが大きく回転する場面があります。
+## 市場の抜粋で試す
 
-『メイドインアビス』を題材にした非公式のファン作品です。既存のボクセル映像の構図と進行を参考に、地形、建物、質感をコードで組み立てて描画しました。
+1. ZIPを展開し、`WorldEdit/Landmarks/01_market.schem` をゲームディレクトリの `config/worldedit/schematics/` にコピーします。
+2. クリエイティブで十分に広い場所を選び、チャットに `//schem load 01_market` と入力します。
+3. `//paste -a` で空気を除いて貼り付けます。建物と重なる場所は上書きされます。直前の編集は `//undo` で戻せます。
 
-## 本編をブラウザで見る
+大きなデータは環境によりメモリや編集上限に達する場合があります。分割版のファイルは同じ駅の入口の高さで、貼り付け位置と向きを変えずに順に貼ってください。詳しくは [日本語の使い方](WorldEdit/README_ja.txt) と [寸法・基準座標の一覧](WorldEdit/index.tsv) を参照してください。
 
-Node.js 22.13 以降、npm、WebGL 2 が使えるブラウザを用意します。
-
-```sh
-npm ci
-npm run dev
-```
-
-表示されたローカル URL を開き、地形の生成が終わるまで待ちます。再生ボタンかスペースキーで再生と一時停止、スライダーや各層のボタンで場面を移動できます。左右の矢印キーで 1 秒ずつ、Shift と左右の矢印キーで 1 フレームずつ移動します。再生中に重い場合は画質を「軽量」に切り替えてください。
-
-## 動画を書き出す
-
-Chromium または Google Chrome、FFmpeg（libx264）、ffprobe が必要です。ブラウザを自動検出できない場合は環境変数 `CHROME` に実行ファイルのパスを設定します。FFmpeg と ffprobe のパスは `FFMPEG`、`FFPROBE` で変更できます。
-
-まず 99〜101 秒の区間を 30 fps で試すと、`out/test.mp4` が生成されます。
-
-```sh
-npm run render -- --start 99 --end 101 --fps 30 --scale 1
-```
-
-全編の書き出しと検査は次のコマンドで行います。
-
-```sh
-npm run render
-npm run verify
-```
-
-本編は `out/abyss.mp4` に保存されます。既定の出力は 1280 × 720、60 fps、8,340 フレーム、H.264、無音です。ソフトウェア描画には数時間かかることがあります。中断した場合は同じ環境で同じコマンドを実行すると、検査済みの区間から再開できます。
-
-## 動作を確かめる
-
-| コマンド | 内容 |
-| --- | --- |
-| `npm run build` | TypeScript の型検査と本番ビルド |
-| `npm run check` | カメラと地形の交差、同じ時刻での描画の再現性 |
-| `npm run check:continuity` | 照明や地形の切り替わり前後の画素差 |
-| `npm run test:player` | ブラウザでの再生、シーク、画質切り替えなど |
-| `npm run preview:video` | 本編から抜粋の WebM を再生成。FFmpeg の libvpx-vp9 が必要 |
-
-Three.js と Vite を使用しています。描画に必要なデータはすべてローカルで生成します。
+全75点のファイルを読み戻してブロック配置を照合しました。WorldEdit 本体での貼り付けは未確認です。
